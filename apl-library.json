@@ -1,0 +1,20 @@
+{
+  "name": "openjij",
+  "package": "openjij",
+  "version": "1.0.0",
+  "title": "مكتبة openjij للغة APL",
+  "description": "مكتبة openjij للغة APL. كلمات عربية للغة APL تلف حزمة openjij.",
+  "entry": "openjij_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openjij"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openjij"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openjij"
+}
